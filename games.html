@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+     <head>
+        <title> Games Page </title>
+        <link rel="stylesheet" href="Assignment1.css">
+    </head>
+    <body>
+        
+        <header class = "bar">
+            <h1>Games </h1> 
+        </header>
+
+        <nav id="main-nav">
+        <ul>
+            <li><a href="home.html"> Home</a></li>
+            <li><a href="games.html">Games</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+        </nav>
+        <h2> Rock, Paper, Scissors</h2>
+        <hr>
+        <form name="rps" onsubmit="startGame(); return false;">
+
+        <div class="choice">
+        <select name="options" id="rps" required>
+        <option value="Rock">Rock</option>
+        <option value="Paper">Paper</option>
+        <option value="Scissors">Scissors</option>
+        
+        </select>
+        <input type="submit" value="Submit">
+        </div>
+    </form >
+    <br>   
+    <hr>
+    <div class="mychoice">
+        <h3> You Chose: </h3>
+        <h4 id="myResult"></h4>
+    </div>
+    <div class="computerchoice">
+        <h3> Computer Chose: </h3>
+        <h4 id="computerResult"></h4>
+    </div>
+    <script type="text/javascript">
+        function computerChoose(){
+            var choice = ["Rock", "Paper", "Scissors", "Spock"];
+
+            var randomNumber = Math.floor(Math.random() * 4);
+
+            return choice[randomNumber];
+
+        }
+        function whoWon(user, computer){
+            if(computer == "Spock"){
+                return "Computer";
+            }
+            if (user == computer){
+                return "Tie";
+            }
+            if ((user == "Rock" && computer == "Scissors") || (user == "Paper" && computer == "Rock") || user == "Scissors" && computer == "Paper"){
+                return "User"
+            }
+            return "Computer"
+            
+        }
+
+        function changeColor(result){
+            if (result == "Computer"){
+                document.body.style.backgroundColor="Red";
+                alert("You Lose")
+            }
+            else if(result == "User"){
+                document.body.style.backgroundColor="Green";
+                alert("You Win")
+
+            }
+            else{
+                document.body.style.backgroundColor="Blue"
+                alert("Tie")
+            }
+
+        }
+        
+        function startGame(){
+            var user = document.getElementById("rps").value;
+
+            var computer = computerChoose();
+            document.getElementById("myResult").textContent = user;
+            document.getElementById("computerResult").textContent = computer;
+            
+            var result = whoWon(user, computer);
+            changeColor(result);
+        }
+
+    </script>
+
+
+        <footer class = "bar">
+            <p>@@@Copyright stuff@@@</p>
+
+        </footer>
+    </body>
+</html>

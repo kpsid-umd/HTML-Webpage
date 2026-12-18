@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+     <head>
+        <title>Contact Page </title>
+        <link rel="stylesheet" href="Assignment1.css">
+    </head>
+    <body>
+        
+        <header class = "bar">
+            <h1>Contact Me! </h1> 
+        </header>
+
+        <nav id="main-nav">
+        <ul>
+            <li><a href="home.html"> Home</a></li>
+            <li><a href="games.html">Games</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+        </nav>
+        <h2>Have Questions? Feel Free to reach out!</h2>
+
+        <form name="Contactform" method="get" action="formsuccess.html" onsubmit ="return formvalidateText()" >
+
+        <div class="namebox">
+        <label for="firstName">Name:</label>
+        <input type="text" id="firstName" required>
+        </div>
+
+        <div class="datebox">
+    
+        <label for="date">Date:</label>      
+        <input type="date" id="date" required></br>
+        </div>
+
+         <div class="concernbox">
+            <label for="concern">Concern:</label>      
+            <textarea id="concerntxt" name="concern" required></textarea>
+
+            </br>
+            <input type="submit" value="Submit">
+
+        </form>
+        </div>
+        <script type="text/javascript">
+            function formvalidateText(){
+                var text = document.getElementById("concerntxt").value;
+
+                var validation = /[!@#$%^&*()_+\-=\[\]{};':"\\|,.<>\/?]+/;
+            
+                if (validation.test(text)){
+                    alert("You have put an invalid character in input!!");
+                    return false;
+                }
+                return true;
+
+
+        }
+
+
+        </script>
+
+        <footer class = "bar">
+            <p>@@@Copyright stuff@@@</p>
+        </footer>
+
+    </body>
+</html>

@@ -1,0 +1,86 @@
+body{
+    background-color: beige;
+}
+
+.bar{
+    text-align: center;
+    background-color :goldenrod;
+    color:black;
+    padding: 2px;
+    margin: 5px;
+}
+
+#main-nav{
+    background-color: lightseagreen ;
+    text-align:center;
+}
+#main-nav li{
+    display: inline-block;
+    position:relative;
+    padding:10px;
+}
+
+#main-nav li:hover{
+    background-color:lightgrey;
+    color:white;
+}
+#main-nav a{
+    text-decoration: none;
+    color:black;
+}
+#main-container{
+    width:100%;
+}
+#content-area{
+    width:60%;
+    display:inline-block;
+    border: 2px solid black;
+}
+.content-box{
+    border:1px solid black;
+    background-color: palegoldenrod;
+    margin: 10px;
+    padding: 10px
+}
+#contact{
+    width:20%;
+    float:right;
+    background-color: burlywood;
+    border: 2px solid black;
+    margin: 1px;
+    padding:0px;
+    text-align:center;
+}
+input[type="button"]:hover{
+    background-color:darkorange;
+    color:white;
+}
+.LinkedInIcon{
+    width: 70px;
+    float: right;
+}
+
+
+#concerntxt{
+    width:400px;
+    height: 80px;
+}
+.mychoice{
+    text-align: center;
+    width: 40%;
+    background-color: white;
+    margin: 0px;
+    padding:30px;
+    display:inline-block;
+    border: 1px solid black;
+
+}
+.computerchoice{
+    text-align: center;
+    width:40%;
+    background-color: white;
+    border: 1px solid black;
+    margin: 0px;
+    padding:30px;
+    float:right
+}
